@@ -18,13 +18,13 @@ const ModernBackground = () => (
   </div>
 );
 
-const GlassCard = ({ children, className = "" }: { children: React.ReactNode, className?: string }) => (
+const GlassCard = ({ children, className = "" }: { children?: React.ReactNode, className?: string }) => (
   <div className={`bg-white/80 backdrop-blur-xl border border-white/60 shadow-xl shadow-slate-200/50 rounded-2xl ${className}`}>
     {children}
   </div>
 );
 
-const Modal = ({ isOpen, onClose, title, children }: { isOpen: boolean; onClose: () => void; title: string; children: React.ReactNode }) => {
+const Modal = ({ isOpen, onClose, title, children }: { isOpen: boolean; onClose: () => void; title: string; children?: React.ReactNode }) => {
   if (!isOpen) return null;
   return (
     <div className="fixed inset-0 z-[100] flex items-center justify-center p-4">
